@@ -14,7 +14,7 @@ Assign time values [ ]
 Traversal Algorithm [ ]  
 Acquire drugs/money/women [ ]  
 
-STRETCH CHECKLIST:
+STRETCH CHECKLIST:  
 GUI [ ]  
 Distance values [ ]  
 Walking between stops [ ]  
